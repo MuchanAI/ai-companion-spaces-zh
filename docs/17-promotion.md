@@ -71,7 +71,7 @@
 >
 > 我不会写代码。整个系统是这么长出来的：我每天发一张手机截图，加一句大白话——"这个对话框太大了""他们说的话又被省略了""这个我不懂你改成更简单的"——Muse 改，改完我打开验。一次改一件事，改完就验。
 >
-> 生活空间可以直接打开看，屋里现在就有人：https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+> 生活空间可以直接打开看，屋里现在就有人：https://muse.ai/s/sheng-huo-kong-jian-gong-kai-yan-shi-jxa7fxf9xd9a4xf/fNi-YWjID9po5lbsR3cFA4XIqrUSH_EsA65CHHu0nT0
 >
 > 仓库在这里：https://github.com/MuchanAI/ai-companion-spaces-zh
 >

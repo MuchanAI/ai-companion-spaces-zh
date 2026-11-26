@@ -44,7 +44,7 @@
 
 ## 为什么仓库里没有截图？
 
-因为拿不准的图不用。我的手机截图里有状态栏、账号信息，公开不合适。生活空间有公开链接，可以直接打开看：https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+因为拿不准的图不用。我的手机截图里有状态栏、账号信息，公开不合适。生活空间有公开链接，可以直接打开看：https://muse.ai/s/sheng-huo-kong-jian-gong-kai-yan-shi-jxa7fxf9xd9a4xf/fNi-YWjID9po5lbsR3cFA4XIqrUSH_EsA65CHHu0nT0
 
 ## 找工作时怎么介绍这个项目？
 

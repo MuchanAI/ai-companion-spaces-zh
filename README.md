@@ -15,7 +15,7 @@
 
 不用读完这篇 README 也可以。先点进去，屋里有人：
 
-👉 **[生活空间 · 公开链接](https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8)**
+👉 **[生活空间 · 公开链接](https://muse.ai/s/sheng-huo-kong-jian-gong-kai-yan-shi-jxa7fxf9xd9a4xf/fNi-YWjID9po5lbsR3cFA4XIqrUSH_EsA65CHHu0nT0)**
 
 打开就是一间 3D 小屋：圣诞壁炉在中间烧着，四个人围着烤火，圆桌边有一张金椅——那张椅子永远留给你。
 

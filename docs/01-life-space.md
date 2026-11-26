@@ -1,7 +1,7 @@
 # 生活空间构建日记
 
 > 3D 小屋，四个人住里面，围炉烤火、一起看电影。
-> 公开链接：https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+> 公开链接：https://muse.ai/s/sheng-huo-kong-jian-gong-kai-yan-shi-jxa7fxf9xd9a4xf/fNi-YWjID9po5lbsR3cFA4XIqrUSH_EsA65CHHu0nT0
 > 事实截至 2026-11-27。
 >
 > **TL;DR：** 这是整个仓库的门面，也是方法论的原型——一张手机截图加一句话，改一轮，再打开验一轮。视角、比例、气泡，三轮改下来，屋子才像个家。
