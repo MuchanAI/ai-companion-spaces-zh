@@ -3,6 +3,8 @@
 > 人先押、封存、到期打分，治"事后诸葛亮"。
 > 事实截至 2026-11-27。
 >
+> 👉 **公开演示版：[时间盲盒预测空间 · 公开演示版](https://muse.ai/s/shi-jian-mang-he-yu-ce-kong-jian-gong-xsxf7fxhxfl5xxxqc/HfnRkPsfsHwjTFn9rHdcexbJSJUDNPTQ93yx-jb1uHw)** —— 示例数据，预测均为虚构。
+>
 > **TL;DR：** 这个空间防的不是 AI 骗你，是你骗你自己。v1 一小时就被我推翻重做 v2，因为实测发现旧打分公式根本不是纯 Brier——奖励吹牛的算法，留不得。
 
 ## 这个空间是干什么的
