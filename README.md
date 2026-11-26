@@ -19,11 +19,6 @@
 
 打开就是一间 3D 小屋：圣诞壁炉在中间烧着，四个人围着烤火，圆桌边有一张金椅——那张椅子永远留给你。
 
-还有两个公开演示版：
-
-- 👉 **[时间盲盒预测空间 · 公开演示版](https://muse.ai/s/shi-jian-mang-he-yu-ce-kong-jian-gong-xsxf7fxhxfl5xxxqc/HfnRkPsfsHwjTFn9rHdcexbJSJUDNPTQ93yx-jb1uHw)** —— 时间盲盒、人先押、到期打分（示例数据）。
-- 👉 **[小红书指数反向雷达 · 公开演示版](https://muse.ai/s/xiao-hong-shu-zhi-shu-fan-xiang-lei-da-jxy7fxhxfmdxtxbn/1qCNimJYgM08b3M_G1XIWBimpbxoJU7khuzrcMbLyMo)** —— 大众关注度风险指数（示例数据）。
-
 ---
 
 ## 目录
